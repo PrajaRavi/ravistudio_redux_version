@@ -378,34 +378,6 @@ IMAGEKIT_URL_ENDPOINT=your_imagekit_url_endpoint
 
 Never commit production credentials or secret keys to Git.
 
----
-
-# ▶️ Running the Project
-
-Clone the repository:
-
-```bash
-git clone <repository-url>
-cd <project-directory>
-```
-
-Install dependencies for the frontend and backend:
-
-```bash
-npm install
-```
-
-Configure the required environment variables.
-
-Start the development servers:
-
-```bash
-npm run dev
-```
-
-The exact commands may vary according to the repository's current package configuration.
-
----
 
 # 🧠 Engineering Challenges
 
