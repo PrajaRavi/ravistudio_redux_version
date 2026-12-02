@@ -55,7 +55,7 @@ const SelectedLang=useSelector(state=>state.User.language)
     <PlaylistSection heading={t("newreleasedsong")} />
     <PlaylistSection heading={t("popularplaylist")} />
     <PlaylistSection heading={t("popularplaylist")} />
-    <RecommSong heading={t("Recommended Song")} />
+    {/* <RecommSong heading={t("Recommended Song")} /> */}
       </Suspense>
 
 <LazySection>
